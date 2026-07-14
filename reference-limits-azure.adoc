@@ -18,12 +18,14 @@ Cloud Volumes ONTAP verfügt über Speicherkonfigurationsgrenzen, um einen zuver
 
 
 
+[[maximum-system-capacity-by-license]]
 == Maximale Systemkapazität pro Lizenz
 
 Die maximale Systemkapazität eines Cloud Volumes ONTAP Systems wird durch die Lizenz bestimmt. Die maximale Systemkapazität umfasst den festplattenbasierten Speicher sowie den Objektspeicher, der für das Data Tiering verwendet wird.
 
 NetApp unterstützt das Überschreiten der Systemkapazitätsgrenze nicht. Wenn Sie die lizenzierte Kapazitätsgrenze erreichen, zeigt die NetApp Console eine Meldung an, die zum Handeln auffordert, und verhindert das Hinzufügen weiterer Festplatten.
 
+[[cap-license-azure]]
 .Kapazitätsgrenze für kapazitätsbasierte Lizenzen
 Mit kapazitätsbasierter Lizenzierung unterstützt jedes Cloud Volumes ONTAP-System Tiering für Objektspeicher. Die gesamte Tiering-Kapazität kann bis zum Bucket-Limit des Cloud-Anbieters skaliert werden. Obwohl die Lizenz keine Kapazitätsbeschränkungen vorsieht, sollten Sie die  https://www.netapp.com/pdf.html?item=/media/17239-tr-4598.pdf["FabricPool Best Practices"^] beachten, um optimale Leistung, Zuverlässigkeit und Kosteneffizienz bei der Konfiguration und Verwaltung des Tierings zu gewährleisten. Weitere Informationen finden Sie in der  https://learn.microsoft.com/en-us/azure/storage/common/scalability-targets-standard-account["Azure-Dokumentation für verwaltete Datenträger"^] und  https://learn.microsoft.com/en-us/azure/storage/blobs/scalability-targets["Azure-Dokumentation für Blob Storage"^].
 
@@ -54,6 +56,7 @@ Die Kapazitätsbegrenzung gilt für das gesamte HA-Paar. Sie gilt nicht pro Knot
 
 
 
+[[aggregate-limits]]
 == Aggregatgrenzen
 
 Cloud Volumes ONTAP nutzt Azure-Speicher als Datenträger und gruppiert diese in . Aggregate stellen Speicherplatz für Volumes bereit.
@@ -83,6 +86,7 @@ Anmerkungen:
 
 
 
+[[disk-and-tiering-limits-by-vm-size]]
 == Festplatten- und Tiering-Beschränkungen nach VM-Größe
 
 Die Kapazitätsgrenzen variieren je nach VM-Größe und Systemtyp (Single Node oder HA-Paar).
@@ -101,6 +105,7 @@ Die Grenzwerte schließen die Root-Disk, die Core-Disk und den VNVRAM nicht ein.
 
 
 
+[[limits-for-different-deployment-modes-of-capacity-based-licensing]]
 === Beschränkungen für verschiedene Bereitstellungsmodi der kapazitätsbasierten Lizenzierung
 
 Für Cloud Volumes ONTAP Systeme mit einem kapazitätsbasierten Lizenzpaket gelten die folgenden Festplattenbeschränkungen https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-licensing.html["Erfahren Sie mehr über die Lizenzierungsoptionen von Cloud Volumes ONTAP"^].
@@ -331,6 +336,7 @@ NOTE: Informationen zu den maximalen Systemkapazitäten und Daten-Tiering-Kapazi
 |===
 
 
+[[limits-for-different-deployment-modes-of-node-based-licensing]]
 === Grenzwerte für verschiedene Bereitstellungsmodi der knotenbasierten Lizenzierung
 
 Die folgenden Speicherbeschränkungen gelten für Cloud Volumes ONTAP Systeme mit knotenbasierter Lizenzierung. Die knotenbasierte Lizenzierung ist das Vorgängermodell, das es ermöglicht, Cloud Volumes ONTAP pro Knoten zu lizenzieren. Die knotenbasierte Lizenzierung ist für Bestandskunden weiterhin verfügbar.
@@ -618,6 +624,7 @@ HA-Paare verfügen über zwei Konfigurationstypen: page blob und multiple availa
 ====
 
 
+[[storage-vm-limits]]
 == Speicher-VM-Grenzen
 
 Einige Konfigurationen ermöglichen es Ihnen, zusätzliche Storage-VMs (SVMs) für Cloud Volumes ONTAP zu erstellen.
@@ -663,6 +670,7 @@ Speicher-VMs für die Notfallwiederherstellung (DR) benötigen keine zusätzlich
 
 
 
+[[file-and-volume-limits]]
 == Datei- und Volume-Grenzwerte
 
 [cols="22,22,56"]
@@ -705,6 +713,7 @@ Speicher-VMs für die Notfallwiederherstellung (DR) benötigen keine zusätzlich
 
 
 
+[[iscsi-storage-limits]]
 == iSCSI-Speichergrenzen
 
 [cols="3*"]

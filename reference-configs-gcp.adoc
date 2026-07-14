@@ -18,6 +18,7 @@ Mehrere Cloud Volumes ONTAP-Konfigurationen werden in Google Cloud unterstützt.
 
 
 
+[[supported-configurations-by-license]]
 == Unterstützte Konfigurationen gemäß Lizenz
 
 Cloud Volumes ONTAP ist in Google Cloud als Einzelknotensystem und als hochverfügbares (HA) Knotenpaar für Fehlertoleranz und unterbrechungsfreie Vorgänge verfügbar.
@@ -179,6 +180,7 @@ Weitere Informationen zu spezifischen Maschinentypen finden Sie in der Google Cl
 
 
 
+[[supported-disk-sizes]]
 == Unterstützte Festplattengrößen
 
 In Google Cloud kann ein Aggregat bis zu 6 Festplatten desselben Typs und derselben Größe enthalten. Die folgenden Festplattengrößen werden unterstützt:
@@ -195,6 +197,7 @@ In Google Cloud kann ein Aggregat bis zu 6 Festplatten desselben Typs und dersel
 
 
 
+[[supported-regions]]
 == Unterstützte Regionen
 
 Informationen zur Unterstützung von Google Cloud-Regionen finden Sie unter https://bluexp.netapp.com/cloud-volumes-global-regions["Cloud Volumes Globale Regionen"^].

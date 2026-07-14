@@ -18,6 +18,7 @@ Cloud Volumes ONTAP verfügt über Speicherkonfigurationsgrenzen, um einen zuver
 
 
 
+[[maximum-system-capacity-by-license]]
 == Maximale Systemkapazität pro Lizenz
 
 Die maximale Systemkapazität eines Cloud Volumes ONTAP Systems wird durch die Lizenz bestimmt. Die maximale Systemkapazität umfasst den festplattenbasierten Speicher sowie den Objektspeicher, der für das Data Tiering verwendet wird.
@@ -26,6 +27,7 @@ NetApp unterstützt das Überschreiten der Systemkapazitätsgrenze nicht. Wenn S
 
 Bei manchen Konfigurationen verhindern Festplattenbeschränkungen, dass Sie das Kapazitätslimit allein durch die Verwendung von Festplatten erreichen. Sie können das Kapazitätslimit erreichen, indem Sie  https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-data-tiering.html["Tiering inaktiver Daten in den Objektspeicher"^]. Weitere Einzelheiten zu den Festplattenbeschränkungen finden Sie unten.
 
+[[cap-license-gcp]]
 .Kapazitätsgrenze für kapazitätsbasierte Lizenzen
 Mit kapazitätsbasierter Lizenzierung unterstützt jedes Cloud Volumes ONTAP-System Tiering für Objektspeicher. Die gesamte Tiering-Kapazität kann bis zum Bucket-Limit des Cloud-Anbieters skaliert werden. Obwohl die Lizenz keine Kapazitätsbeschränkungen vorsieht, sollten Sie die  https://www.netapp.com/pdf.html?item=/media/17239-tr-4598.pdf["FabricPool Best Practices"^] befolgen, um optimale Leistung, Zuverlässigkeit und Kosteneffizienz bei der Konfiguration und Verwaltung des Tierings zu gewährleisten. Weitere Informationen finden Sie in der  https://cloud.google.com/storage/docs/buckets["Google Cloud-Dokumentation"^].
 
@@ -59,6 +61,7 @@ Nein, das ist nicht der Fall. Daten in einem HA-Paar werden synchron zwischen de
 
 
 
+[[aggregate-limits]]
 == Aggregatgrenzen
 
 Cloud Volumes ONTAP gruppiert Google Cloud Platform-Festplatten in . Aggregate stellen Speicher für Volumes bereit.
@@ -92,6 +95,7 @@ Anmerkungen:
 
 
 
+[[disk-and-tiering-limits]]
 == Festplatten- und Tiering-Beschränkungen
 
 Die folgende Tabelle zeigt die maximale Systemkapazität bei alleiniger Nutzung von Festplatten sowie bei Nutzung von Festplatten und der Auslagerung seltener Daten in Objektspeicher. Die Festplattenbeschränkungen gelten ausschließlich für Festplatten, die Benutzerdaten enthalten. Die Beschränkungen umfassen nicht die Boot-Festplatte, die Root-Festplatte oder NVRAM.
@@ -120,6 +124,7 @@ Die folgende Tabelle zeigt die maximale Systemkapazität bei alleiniger Nutzung 
 
 
 
+[[storage-vm-limits]]
 == Speicher-VM-Grenzen
 
 Einige Konfigurationen ermöglichen es Ihnen, zusätzliche Storage-VMs (SVMs) für Cloud Volumes ONTAP zu erstellen.
@@ -164,6 +169,7 @@ Storage-VMs, die Sie für die Notfallwiederherstellung (Disaster Recovery, DR) k
 
 
 
+[[logical-storage-limits]]
 == Logische Speichergrenzen
 
 [cols="22,22,56"]
@@ -206,6 +212,7 @@ Storage-VMs, die Sie für die Notfallwiederherstellung (Disaster Recovery, DR) k
 
 
 
+[[iscsi-storage-limits]]
 == iSCSI-Speichergrenzen
 
 [cols="3*"]
@@ -247,6 +254,7 @@ Storage-VMs, die Sie für die Notfallwiederherstellung (Disaster Recovery, DR) k
 |===
 
 
+[[cloud-volumes-ontap-ha-pairs-do-not-support-immediate-storage-giveback]]
 == Cloud Volumes ONTAP HA pairs unterstützen keine sofortige Speicherrückgabe
 
 Nach einem Neustart eines Knotens muss der Partner die Daten synchronisieren, bevor er den Speicher zurückgeben kann. Die Zeit, die für die erneute Synchronisierung der Daten benötigt wird, hängt von der Menge der von Clients geschriebenen Daten während des Ausfalls des Knotens und von der Schreibgeschwindigkeit während der Rückgabe ab.

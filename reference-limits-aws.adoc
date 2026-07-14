@@ -18,6 +18,7 @@ Cloud Volumes ONTAP verfügt über Speicherkonfigurationsgrenzen, um einen zuver
 
 
 
+[[maximum-system-capacity-by-license]]
 == Maximale Systemkapazität pro Lizenz
 
 Die maximale Systemkapazität umfasst Festplattenspeicher sowie Objektspeicher, der für die Datenschichtung verwendet wird.
@@ -26,6 +27,7 @@ NetApp unterstützt das Überschreiten der Systemkapazitätsgrenze nicht. Wenn S
 
 Bei manchen Konfigurationen verhindern Festplattenbeschränkungen, dass die Kapazitätsgrenze allein durch die Verwendung von Festplatten erreicht wird. In diesen Fällen können Sie die Kapazitätsgrenze durch  https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-data-tiering.html["Tiering inaktiver Daten in den Objektspeicher"^] erreichen. Weitere Einzelheiten zu Kapazitäts- und Festplattenbeschränkungen finden Sie unten.
 
+[[cap-license-aws]]
 .Kapazitätsgrenze für kapazitätsbasierte Lizenzen
 Mit kapazitätsbasierter Lizenzierung unterstützt jedes Cloud Volumes ONTAP-System Tiering für Objektspeicher. Die gesamte Tiering-Kapazität kann bis zum Bucket-Limit des Cloud-Anbieters skaliert werden. Obwohl die Lizenz keine Kapazitätsbeschränkungen vorsieht, sollten Sie die  https://www.netapp.com/pdf.html?item=/media/17239-tr-4598.pdf["FabricPool Best Practices"^] befolgen, um optimale Leistung, Zuverlässigkeit und Kosteneffizienz bei der Konfiguration und Verwaltung des Tierings zu gewährleisten. Weitere Informationen finden Sie in der  https://docs.aws.amazon.com/AmazonS3/latest/userguide/BucketRestrictions.html["AWS-Dokumentation"^].
 
@@ -59,6 +61,7 @@ Nein, das ist nicht der Fall. Daten in einem AWS HA-Paar werden synchron zwische
 
 
 
+[[aggregate-limits]]
 == Aggregatgrenzen
 
 Cloud Volumes ONTAP verwendet EBS-Volumes als Datenträger und gruppiert sie in . Aggregate stellen Speicher für Volumes bereit.
@@ -97,6 +100,7 @@ Anmerkungen:
 
 
 
+[[disk-and-tiering-limits-by-ec2-instance]]
 == Festplatten- und Tiering-Grenzwerte nach EC2-Instanz
 
 Die Kapazitätsgrenzen unterscheiden sich je nach der verwendeten EC2-Instanztypfamilie und je nachdem, ob Sie ein Einzelknotensystem oder ein HA-Paar-System verwenden.
@@ -113,6 +117,7 @@ Die Grenzwerte schließen die Boot-Disk und die Root-Disk nicht ein.
 
 
 
+[[limits-for-different-deployment-modes-of-capacity-based-licensing]]
 === Beschränkungen für verschiedene Bereitstellungsmodi der kapazitätsbasierten Lizenzierung
 
 Die folgenden Festplattenbeschränkungen gelten für Cloud Volumes ONTAP Systeme, die ein kapazitätsbasiertes Lizenzpaket verwenden. https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-licensing.html["Erfahren Sie mehr über die Lizenzierungsoptionen von Cloud Volumes ONTAP"^]
@@ -168,6 +173,7 @@ NOTE: Informationen zu maximalen Systemkapazitäten und Daten-Tiering-Kapazität
 
 
 
+[[limits-for-different-deployment-modes-of-node-based-licensing]]
 === Grenzwerte für verschiedene Bereitstellungsmodi der knotenbasierten Lizenzierung
 
 Die folgenden Festplattenbeschränkungen gelten für Cloud Volumes ONTAP-Systeme, die die knotenbasierte Lizenzierung verwenden, das vorherige Lizenzmodell, das es ermöglichte, Cloud Volumes ONTAP pro Knoten zu lizenzieren. Die knotenbasierte Lizenzierung ist weiterhin für bestehende Kunden verfügbar.
@@ -272,6 +278,7 @@ Die AWS Secret Cloud und Top Secret Cloud Regionen unterstützen den Kauf mehrer
 
 
 
+[[storage-vm-limits]]
 == Speicher-VM-Grenzen
 
 Einige Konfigurationen ermöglichen es Ihnen, zusätzliche Storage-VMs (SVMs) für Cloud Volumes ONTAP zu erstellen.
@@ -316,6 +323,7 @@ Storage-VMs, die Sie für die Notfallwiederherstellung (Disaster Recovery, DR) k
 
 
 
+[[storage-vm-limit-by-ec2-instance-type]]
 === Speicher-VM-Limit nach EC2-Instanztyp
 
 Beim Erstellen einer zusätzlichen Storage-VM müssen Sie dem Port e0a private IP-Adressen zuweisen. Die folgende Tabelle zeigt die maximale Anzahl privater IP-Adressen pro Schnittstelle sowie die Anzahl der IP-Adressen, die am Port e0a nach der Bereitstellung von Cloud Volumes ONTAP verfügbar sind. Die Anzahl der verfügbaren IP-Adressen beeinflusst direkt die maximale Anzahl der Storage-VMs für diese Konfiguration.
@@ -417,6 +425,7 @@ Da hierfür eine private IP-Adresse erforderlich ist, wird die Anzahl der zusät
 
 
 
+[[file-and-volume-limits]]
 == Datei- und Volume-Grenzwerte
 
 [cols="22,22,56"]
@@ -459,6 +468,7 @@ Da hierfür eine private IP-Adresse erforderlich ist, wird die Anzahl der zusät
 
 
 
+[[iscsi-storage-limits]]
 == iSCSI-Speichergrenzen
 
 [cols="3*"]

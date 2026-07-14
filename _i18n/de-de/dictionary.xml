@@ -102,7 +102,6 @@
   <block id="98ade5346ada08656e0c7b517b695d0f" category="paragraph">Jede Cloud Volumes ONTAP-Lizenz unterstützt unterschiedliche EC2-Instanztypen. Zur besseren Übersicht zeigt die folgende Tabelle die vCPU, den RAM und die Bandbreite für jeden unterstützten Instanztyp.<block ref="7fe5ce03f92ccda8dcb0aa0fab836a1f" category="inline-link-rx"></block></block>
   <block id="afea36f2c9999a231c58b7e9dcf3b16e" category="paragraph">Cloud Volumes ONTAP kann entweder auf einer Reserved- oder On-demand-EC2-Instanz ausgeführt werden. Lösungen, die andere Instanztypen verwenden, werden nicht unterstützt.</block>
   <block id="c7d741925ef81824617c6a2975104e27" category="inline-link">NetApp Technical Report 4383: Leistungscharakterisierung von Cloud Volumes ONTAP in Amazon Web Services mit Anwendungsworkloads</block>
-  <block id="b710bbf07a9ba1fa06f2e6f4e77a42db" category="paragraph">Die in der folgenden Tabelle aufgeführten Bandbreiten entsprechen den dokumentierten AWS-Grenzwerten für jeden Instanztyp. Diese Grenzwerte stimmen nicht vollständig mit dem überein, was Cloud Volumes ONTAP bereitstellen kann. Für die erwartete Leistung siehe <block ref="c23654021de34c23e6d408104aa3bf49" category="inline-link-rx"></block>.</block>
   <block id="794df3791a8c800841516007427a2aa3" category="cell">Lizenz</block>
   <block id="4a7243646d30fc1e81eca2df9826cc03" category="cell">Unterstützte Instanz</block>
   <block id="5d56dbd20d9ee1ab8a722ff12e331953" category="cell">vCPU</block>
@@ -890,4 +889,5 @@
   <block id="c7bcac860b797f27404d6345b36c3e95" category="paragraph">Der Cloud Volumes ONTAP 9.17.1 P6 Patch ist jetzt für das Upgrade in AWS, Azure und Google Cloud verfügbar. Die Console wird Sie auffordern, Ihre bestehenden Systeme auf diese Patch-Version zu aktualisieren.</block>
   <block id="4d90d21642c7222312363da000d7409f" category="inline-link-macro">Sehen Sie sich die Liste der im P6 Patch behobenen Fehler an</block>
   <block id="9cc7d1e306d6a5fe0c2d14528a2bbb0d" category="paragraph"><block ref="d1851ca2607b699d731598b241fc23ed" category="inline-link-macro-rx"></block> (NetApp Support-Website-Anmeldung erforderlich).</block>
+  <block id="fb83bdf454bf964031306f46d967b051" category="paragraph">Die in der folgenden Tabelle aufgeführten Bandbreiten entsprechen den dokumentierten AWS-Grenzwerten für jeden Instanztyp. Diese Grenzwerte stimmen nicht vollständig mit dem überein, was Cloud Volumes ONTAP bereitstellen kann. Für die erwartete Leistung siehe <block ref="f9e25e1e3616de01564541c204317f8f" category="inline-link-rx"></block>.</block>
 </blocks>

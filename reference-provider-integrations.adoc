@@ -18,6 +18,7 @@ Erfahren Sie, wie NetApp mit Cloud-Anbietern zusammenarbeitet, um potenzielle Pr
 
 
 
+[[collaborative-support-best-practices]]
 == Best Practices für kollaborativen Support
 
 NetApp ist bestrebt, den Lizenznehmer zu unterstützen und wird wirtschaftlich vertretbare Anstrengungen unternehmen, um technische Supportprobleme für Cloud Volumes ONTAP zu lösen, wenn diese vom Lizenznehmer gemeldet werden. NetApp und der jeweilige Cloud-Anbieter haben keine direkten Supportverpflichtungen für die jeweils lizenzierte Software oder Infrastruktur des anderen.
@@ -26,6 +27,7 @@ NetApp hat Tools implementiert, die darauf abzielen, bei technischen Problemen d
 
 
 
+[[azure-maintenance-events]]
 == Azure-Wartungsereignisse
 
 Microsoft plant und kündigt Wartungsereignisse auf seiner Azure Virtual Machine (VM) Infrastruktur programmatisch an, die Auswirkungen auf Cloud Volumes ONTAP VMs haben können. Diese Ereignisse werden 15 Minuten vor dem Wartungsfenster angekündigt.

@@ -18,6 +18,7 @@ Mehrere Cloud Volumes ONTAP-Konfigurationen werden in AWS unterstützt.
 
 
 
+[[supported-number-of-nodes]]
 == Unterstützte Anzahl von Knoten
 
 Cloud Volumes ONTAP ist in AWS als Einzelknotensystem und als Hochverfügbarkeits-Knotenpaar (HA) für Fehlertoleranz und unterbrechungsfreie Vorgänge verfügbar.
@@ -26,12 +27,14 @@ Die Aufrüstung eines Einzelknotensystems auf ein HA-Paar wird nicht unterstütz
 
 
 
+[[supported-storage]]
 == Unterstützter Speicher
 
 Cloud Volumes ONTAP unterstützt verschiedene Typen von EBS-Datenträgern und S3-Objektspeicher für das Data Tiering. Die maximale Speicherkapazität wird durch die gewählte Lizenz bestimmt.
 
 
 
+[[storage-support-by-license]]
 === Speicherunterstützung nach Lizenz
 
 Jede Lizenz unterstützt eine unterschiedliche maximale Systemkapazität. Die maximale Systemkapazität umfasst den Festplattenspeicher sowie den für Data Tiering verwendeten Objektspeicher. NetApp unterstützt eine Überschreitung dieses Limits nicht.
@@ -112,6 +115,7 @@ Anmerkungen:
 ====
 
 
+[[supported-disk-sizes]]
 === Unterstützte Festplattengrößen
 
 In AWS kann ein Aggregat bis zu 6 gleich große Festplatten enthalten. Wenn Sie jedoch eine Konfiguration haben, die die Amazon EBS Elastic Volumes-Funktion unterstützt, kann ein Aggregat bis zu 8 Festplatten enthalten. https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-aws-elastic-volumes.html["Erfahren Sie mehr über die Unterstützung für Elastic Volumes"^]
@@ -154,13 +158,14 @@ In AWS kann ein Aggregat bis zu 6 gleich große Festplatten enthalten. Wenn Sie 
 |===
 
 
+[[supported-ec2-compute]]
 == Unterstützte EC2 compute
 
 Jede Cloud Volumes ONTAP-Lizenz unterstützt unterschiedliche EC2-Instanztypen. Zur besseren Übersicht zeigt die folgende Tabelle die vCPU, den RAM und die Bandbreite für jeden unterstützten Instanztyp. https://aws.amazon.com/ec2/instance-types/["Sie sollten sich für die neuesten und vollständigen Details zu EC2-Instanztypen an AWS wenden"^]
 
 Cloud Volumes ONTAP kann entweder auf einer Reserved- oder On-demand-EC2-Instanz ausgeführt werden. Lösungen, die andere Instanztypen verwenden, werden nicht unterstützt.
 
-Die in der folgenden Tabelle aufgeführten Bandbreiten entsprechen den dokumentierten AWS-Grenzwerten für jeden Instanztyp. Diese Grenzwerte stimmen nicht vollständig mit dem überein, was Cloud Volumes ONTAP bereitstellen kann. Für die erwartete Leistung siehe  https://www.netapp.com/pdf.html?item=/media/9088-tr4383pdf.pdf["NetApp Technical Report 4383: Leistungscharakterisierung von Cloud Volumes ONTAP in Amazon Web Services mit Anwendungsworkloads"^].
+Die in der folgenden Tabelle aufgeführten Bandbreiten entsprechen den dokumentierten AWS-Grenzwerten für jeden Instanztyp. Diese Grenzwerte stimmen nicht vollständig mit dem überein, was Cloud Volumes ONTAP bereitstellen kann. Für die erwartete Leistung siehe  https://www.netapp.com/pdf.html?item=/media/9088-tr4383.pdf["NetApp Technical Report 4383: Leistungscharakterisierung von Cloud Volumes ONTAP in Amazon Web Services mit Anwendungsworkloads"^].
 
 [cols="8*"]
 |===
@@ -257,6 +262,7 @@ Hohe Schreibgeschwindigkeit wird bei diesen Instanztypen in AWS Local Zones nich
 
 
 
+[[c4-m4-and-r4-instances-no-longer-supported]]
 === c4-, m4- und r4-Instanzen werden nicht mehr unterstützt
 
 Cloud Volumes ONTAP unterstützt die EC2-Instanztypen c4, m4 und r4 in AWS nicht mehr. Wenn Ihr System auf einer c4-, m4- oder r4-Instanz läuft, wechseln Sie zu einer c5-, m5- oder r5-Instanz. Sie können kein Upgrade auf diese Version durchführen, bis Sie den Instanztyp geändert haben.
@@ -272,6 +278,7 @@ Weitere Informationen finden Sie unter:
 
 
 
+[[supported-regions]]
 == Unterstützte Regionen
 
 Informationen zur Unterstützung von AWS-Regionen finden Sie unter https://bluexp.netapp.com/cloud-volumes-global-regions["Cloud Volumes Globale Regionen"^].
