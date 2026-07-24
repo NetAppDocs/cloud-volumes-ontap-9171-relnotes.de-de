@@ -20,6 +20,24 @@ Neue Cloud Volumes ONTAP-Funktionen werden auch in den neuesten Versionen der Ne
 
 
 
+[[9-17-1-p8-22-july-2026]]
+== 9.17.1 P8 (22. Juli 2026)
+
+Der Cloud Volumes ONTAP 9.17.1 P8 Patch ist jetzt für das Upgrade in AWS, Azure und Google Cloud verfügbar. Die Konsole fordert Sie auf, Ihre bestehenden Systeme auf diese Patch-Version zu aktualisieren.
+
+link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downloads-tab/download/62632/9.17.1P8["Sehen Sie sich die Liste der im P8 Patch behobenen Fehler an"^] (NetApp Support-Website-Anmeldung erforderlich).
+
+
+
+[[9-17-1-p7-22-july-2026]]
+== 9.17.1 P7 (22. Juli 2026)
+
+Der Cloud Volumes ONTAP 9.17.1 P7 Patch ist jetzt für das Upgrade in AWS, Azure und Google Cloud verfügbar. Die Konsole fordert Sie auf, Ihre bestehenden Systeme auf diese Patch-Version zu aktualisieren.
+
+link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downloads-tab/download/62632/9.17.1P7["Sehen Sie sich die Liste der im P7 Patch behobenen Fehler an"^] (NetApp Support-Website-Anmeldung erforderlich).
+
+
+
 [[9-17-1-p6-17-april-2026]]
 == 9.17.1 P6 (17. April 2026)
 

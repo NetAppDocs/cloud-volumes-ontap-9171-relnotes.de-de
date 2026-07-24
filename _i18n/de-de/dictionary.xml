@@ -890,4 +890,12 @@
   <block id="4d90d21642c7222312363da000d7409f" category="inline-link-macro">Sehen Sie sich die Liste der im P6 Patch behobenen Fehler an</block>
   <block id="9cc7d1e306d6a5fe0c2d14528a2bbb0d" category="paragraph"><block ref="d1851ca2607b699d731598b241fc23ed" category="inline-link-macro-rx"></block> (NetApp Support-Website-Anmeldung erforderlich).</block>
   <block id="fb83bdf454bf964031306f46d967b051" category="paragraph">Die in der folgenden Tabelle aufgeführten Bandbreiten entsprechen den dokumentierten AWS-Grenzwerten für jeden Instanztyp. Diese Grenzwerte stimmen nicht vollständig mit dem überein, was Cloud Volumes ONTAP bereitstellen kann. Für die erwartete Leistung siehe <block ref="f9e25e1e3616de01564541c204317f8f" category="inline-link-rx"></block>.</block>
+  <block id="ebc5bc85cd8e1d6223d38c9aad3c412f" category="section-title">9.17.1 P8 (22. Juli 2026)</block>
+  <block id="a84099fa788d91e90b8bb959420dd3e5" category="paragraph">Der Cloud Volumes ONTAP 9.17.1 P8 Patch ist jetzt für das Upgrade in AWS, Azure und Google Cloud verfügbar. Die Konsole fordert Sie auf, Ihre bestehenden Systeme auf diese Patch-Version zu aktualisieren.</block>
+  <block id="a5757ef07045a814bda504c5b48177c6" category="inline-link-macro">Sehen Sie sich die Liste der im P8 Patch behobenen Fehler an</block>
+  <block id="6eb6408c9647d70e42869f3ac16ba9f2" category="paragraph"><block ref="0251a500a7ed9a6fd48932be67a574a7" category="inline-link-macro-rx"></block> (NetApp Support-Website-Anmeldung erforderlich).</block>
+  <block id="e0bfaffb846727a62feb2979fc671ac4" category="section-title">9.17.1 P7 (22. Juli 2026)</block>
+  <block id="b55ddbbed17e1b675f73274aaa6f0d6a" category="paragraph">Der Cloud Volumes ONTAP 9.17.1 P7 Patch ist jetzt für das Upgrade in AWS, Azure und Google Cloud verfügbar. Die Konsole fordert Sie auf, Ihre bestehenden Systeme auf diese Patch-Version zu aktualisieren.</block>
+  <block id="7fa6a95154192207488dcc8bf13f9366" category="inline-link-macro">Sehen Sie sich die Liste der im P7 Patch behobenen Fehler an</block>
+  <block id="ffa667317f0f22f339073864b82c97a1" category="paragraph"><block ref="51c26b70c653c2083caab58aa2584b1f" category="inline-link-macro-rx"></block> (NetApp Support-Website-Anmeldung erforderlich).</block>
 </blocks>
